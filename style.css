@@ -1,0 +1,119 @@
+/*universal selector*/
+*{padding: 0;
+margin: 0;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+background-color: #ee0f0f;}
+div{
+    border: 10px inset gold;
+    width: 300;
+    text-align: center;
+}
+
+p
+{color: blue;background-color: rgb(188, 230, 4); text-align: center;}
+
+.heading{
+    text-decoration: underline;
+    color: rgb(247, 145, 13);
+}
+/*class selector*/
+.style-div{
+    border:  2px inset green;
+    width: 500;
+    text-align: end;
+}
+
+
+/*id- selectors*/
+ 
+#tutorial {
+    color: red;font-size: 20px;
+}
+#tutorials {
+    color:green ;font-size: 15px;font-weight: bold;
+}
+/*attribute selectors*/
+a[href="https://zinduaschool.com"]
+{
+    background-color: brown;
+    color: #3718e6;
+}
+a[target]{
+   
+    background-color: rgb(43, 19, 19);
+    color: #3da546;
+}
+a[target="_blank"]{
+   
+    background-color: rgb(0, 0, 0);
+    color: #daf108;
+}
+a[target="_self"]{
+   
+    background-color: rgb(56, 209, 214);
+    color: #d316ba;
+}
+a[target="_all"]{
+   
+    background-color: rgb(248, 7, 7);
+    color: #00b5c2;
+}
+/*group selectors*/
+h1,h2{
+    background-color: gray;
+}
+/*pseudo-class selector*/
+
+a:hover{cursor: pointer;
+background-color: #daf108;
+
+}
+button{color: #000;background-color: #d316ba;}
+button:active{background-color: aqua;
+    cursor: pointer;
+    color: #fff;
+
+}
+input{border: #3da546 solid 3px;
+border-radius: 5px;}
+input :focus{border-color: #f59f00;cursor: pointer;}
+p::before{
+    content: "Note :";
+    font-weight: bold;
+    color: #3718e6;
+}
+p ::after{
+    content:"[Read More]" ;
+     font-style: italic;
+    color: #f50d8c;}
+
+    /*descendant selector*/
+    div p {
+        color: #000;
+
+    }
+    /*child selectors*/
+    div > p {
+        color: #ec00b1;
+        font-size: 30px;
+    }
+
+/*adjascent sibling*/
+ h1 + p {/*second child get the changes*/
+    margin-top: 5px;
+    color: #ee0f0f;
+}
+/*general sibling selectors for related silings*/
+h1 ~ p {color: #d316ba;
+
+}
+/*nested selectors*/
+nav{
+    & ul{
+    list-style: none;
+& li {
+}
+& a{ display: inline-block;
+text-decoration: none;
+color: #3da546; &:hover }}  
+}
